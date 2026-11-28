@@ -8468,7 +8468,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcne.so",
             ],
             shared_libs: [
-                "libbinder_shim",
                 "libcutils",
                 "liblog",
                 "libdiag",
@@ -13532,7 +13531,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libqcc_sdk.so",
             ],
             shared_libs: [
-                "libbinder_shim",
                 "libcutils",
                 "liblog",
                 "libutils",
@@ -13685,7 +13683,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libqcodec2_core.so",
             ],
             shared_libs: [
-                "libcodec2_shim",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -16351,35 +16348,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libsensorslog",
                 "libsnsapi",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsensorndkbridge",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libsensorndkbridge.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder_ndk",
-                "libutils",
-                "android.frameworks.sensorservice-V1-ndk",
-                "android.hardware.sensors-V3-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -19593,8 +19561,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.libdpmframework.so",
             ],
             shared_libs: [
-                "libhidlbase_shim",
-                "libbinder_shim",
                 "libdiag",
                 "libbinder",
                 "libbinder_ndk",
@@ -26474,7 +26440,6 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/qcc-vendor",
             ],
             shared_libs: [
-                "libbinder_shim",
                 "libcutils",
                 "liblog",
                 "libutils",
@@ -27665,7 +27630,6 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/xtra-daemon",
             ],
             shared_libs: [
-                "libbinder_shim",
                 "libutils",
                 "libcutils",
                 "libcrypto",
